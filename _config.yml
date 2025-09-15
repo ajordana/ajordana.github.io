@@ -261,7 +261,6 @@ timezone: Etc/UTC # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 # Plugins
 plugins:
-  - jekyll-scholar
   - jekyll-feed
   - jekyll-gist
   - jekyll-paginate
@@ -317,11 +316,3 @@ compress_html:
 
 
 
-scholar:
-  style: modern-language-association
-  locale: en
-  source: _bibliography
-  bibliography: papers.bib
-  bibliography_template: bib_entry
-  sort_by: year, month
-  order: descending

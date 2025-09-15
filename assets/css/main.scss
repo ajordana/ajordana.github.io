@@ -41,3 +41,113 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+
+
+
+
+
+
+/* ------------------------------
+   Publications styles (chip-based, no underline)
+   ------------------------------ */
+
+   .page__content,
+   .archive,
+   .pub-item { overflow: visible; }
+   
+   .pub-list {
+     list-style: none;
+     padding-left: 1.25rem;
+     margin: 0;
+   }
+   
+   .pub-item {
+     margin: .8rem 0 1rem;
+     line-height: 1.55;
+   }
+   
+   /* Action row: chips inline */
+   .pub-actions {
+     margin-left: .5rem;
+     display: inline-flex;
+     gap: .6rem;
+     align-items: flex-start;
+     flex-wrap: wrap;
+   }
+   
+   /* Base style for all chips (Paper, Video, Abstract) */
+   .action-chip {
+     display: inline-flex;
+     align-items: center;
+     gap: .35rem;
+     padding: .25rem .7rem;
+     border-radius: 14px;
+     border: 1px solid #cfd1d4;
+     font-size: .9em;
+     line-height: 1.2;
+     cursor: pointer;
+     text-decoration: none !important; /* 🚫 no underline */
+     background: inherit; /* match theme */
+     color: inherit;      /* match theme */
+     user-select: none;
+     white-space: nowrap;
+   }
+   
+   .action-chip i {
+     font-size: 1em;
+   }
+   
+   /* Hover/focus states */
+   .action-chip:hover,
+   .action-chip:focus {
+     background: rgba(0,0,0,0.05);
+     text-decoration: none !important; /* 🚫 no underline */
+   }
+   
+   /* Specific colors for icons */
+   .action-chip .fa-file-pdf { color: #d9534f; }  /* red for PDF */
+   .action-chip .fa-youtube { color: #ff0000; }   /* red for YouTube */
+   
+   /* Abstract toggle (details) */
+   .abstract-wrap {
+     display: inline-block;
+     margin: 0;
+   }
+   .abstract-wrap[open] .action-chip {
+     background: rgba(0,0,0,0.05); /* highlight when open */
+   }
+   
+   .abstract-chip {
+     list-style: none; /* remove disclosure arrow */
+   }
+   .abstract-chip::-webkit-details-marker,
+   .abstract-chip::marker {
+     display: none;
+   }
+   
+   /* Expanded abstract text */
+   .abstract-text {
+     flex-basis: 100%; /* push below row */
+     margin-top: .5rem;
+     padding: .6rem .8rem;
+     border: 1px solid #cfd1d4;
+     border-radius: 6px;
+     font-size: .95em;
+     line-height: 1.45;
+   }
+   
+   /* Mobile tweak */
+   @media (max-width: 520px) {
+     .pub-actions {
+       gap: .5rem .8rem;
+     }
+   }
+   
+   /* Print: hide actions */
+   @media print {
+     .pub-actions { display: none !important; }
+   }
+   
+   .pub-actions {
+    margin-bottom: 1rem; /* adds space after the icons row */
+  }

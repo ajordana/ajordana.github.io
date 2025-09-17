@@ -6,13 +6,15 @@ permalink: /projects/risk_sensitive/
 ---
 
 
-In the early years of my PhD, I investigated how to handle risk in robotics, especially the one resulting from estimation uncertainty. More specifically, I studied a formulation called Dynamic Game Control with Imperfect State Observation and proposed an efficient way to solve it. This [work]({{"https://arxiv.org/pdf/2206.11341"}}){:target="_blank" rel="noopener"} was published in Control Systems Letters in 2022.
+In the early years of my PhD, I investigated how to handle risk in robotics, especially the one resulting from estimation uncertainty. More specifically, I studied a formulation called Dynamic Game Control with Imperfect State Observation and proposed an efficient way to solve it [1]. Later, I deployed a variation of this controller on a quadruped robot [2].
 
 
 
 ## Selected publications
 
 
-- {% include bibliography/rs-ekf.html %}
+[1] {% include bibliography/dynamic-game.html %}
 
-- {% include bibliography/dynamic-game.html %}
+[2] {% include bibliography/rs-ekf.html %}
+
+[3] {% include bibliography/irisc.html %}

@@ -8,9 +8,9 @@ redirect_from:
 ---
 
 
-I am a postdoctoral researcher in robotics at LAAS-CNRS (Toulouse, France), working with [Nicolas Mansard]({{"https://gepettoweb.laas.fr/index.php/Members/NicolasMansard"}}){:target="_blank" rel="noopener"}. Currently, I am most interested in zero-order optimization techniques and in how they connect to reinforcement learning algorithms.
+I am a postdoctoral researcher at TU Berlin and Fraunhofer HHI, working with [Marc Toussaint]({{"https://www.user.tu-berlin.de/mtoussai/"}}){:target="_blank" rel="noopener"} and [Wojciech Samek]({{"https://iphome.hhi.de/samek/"}}){:target="_blank" rel="noopener"}. Currently, I am most interested in goal-conditioned reinforcement learning and its connections to planning.
 
-Before that, I completed a brief postdoc and my PhD at New York University, where I was supervised by [Ludovic Righetti]({{"https://engineering.nyu.edu/faculty/ludovic-righetti"}}){:target="_blank" rel="noopener"} and [Justin Carpentier]({{"https://jcarpent.github.io/"}}){:target="_blank" rel="noopener"}. During my PhD, I developed efficient numerical optimization solvers to make Model Predictive Control more robust and risk-aware. 
+Before that, I was postdoctoral researcher at LAAS-CNRS (Toulouse, France), working with [Nicolas Mansard]({{"https://gepettoweb.laas.fr/index.php/Members/NicolasMansard"}}){:target="_blank" rel="noopener"}. Prior to that, I completed my PhD at New York University, where I was supervised by [Ludovic Righetti]({{"https://engineering.nyu.edu/faculty/ludovic-righetti"}}){:target="_blank" rel="noopener"} and [Justin Carpentier]({{"https://jcarpent.github.io/"}}){:target="_blank" rel="noopener"}. During my PhD, I developed efficient numerical optimization solvers to make Model Predictive Control more robust and risk-aware. 
 
  My research interests include optimal control, numerical optimization for robotics, estimation, and robot learning. Here is a list of the main research projects I have been involved in.<br><br>
 
